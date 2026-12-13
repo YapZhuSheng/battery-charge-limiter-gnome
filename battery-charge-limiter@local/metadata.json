@@ -1,0 +1,10 @@
+{
+  "uuid": "battery-charge-limiter@local",
+  "name": "Battery Charge Limiter",
+  "description": "Adds a Charge Limit toggle to Quick Settings for setting the battery's maximum charge threshold (charge_control_end_threshold). Designed for ASUS and other laptops with kernel charge threshold support.\n\nRequires the bundled privileged helper and polkit policy (run install.sh).",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.battery-charge-limiter",
+  "gettext-domain": "battery-charge-limiter",
+  "url": "https://github.com/",
+  "version": 1
+}

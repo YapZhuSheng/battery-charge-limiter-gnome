@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="battery-charge-limiter">
+  <schema id="org.gnome.shell.extensions.battery-charge-limiter"
+          path="/org/gnome/shell/extensions/battery-charge-limiter/">
+    <key name="limit" type="i">
+      <range min="20" max="99"/>
+      <default>80</default>
+      <summary>Charge limit</summary>
+      <description>Maximum charge level (in percent) applied when the Charge Limit toggle is turned on.</description>
+    </key>
+    <key name="show-indicator" type="b">
+      <default>false</default>
+      <summary>Show top bar indicator</summary>
+      <description>Show an icon in the top bar while charging is limited.</description>
+    </key>
+  </schema>
+</schemalist>
